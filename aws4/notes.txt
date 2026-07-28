@@ -1,0 +1,12 @@
+[
+    [
+        "nat-0d01c90832ceae4b7",
+        "available"
+    ]
+]
+[
+    "52.77.204.44"
+]
+[
+    "354102625639.dkr.ecr.ap-southeast-1.amazonaws.com/devops-bootcamp/miqdad"
+]
