@@ -4,3 +4,6 @@ fattouche.ns.cloudflare.com
 
 portfolio:
 https://resume.midev.my/
+
+private:
+https://private-site-6p8.pages.dev/
