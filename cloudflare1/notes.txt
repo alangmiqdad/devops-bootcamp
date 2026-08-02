@@ -1,0 +1,6 @@
+Nameserver:
+becky.ns.cloudflare.com
+fattouche.ns.cloudflare.com
+
+portfolio:
+https://resume.midev.my/
