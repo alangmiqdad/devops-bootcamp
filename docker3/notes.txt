@@ -1,0 +1,8 @@
+NETWORK ID     NAME                  DRIVER    SCOPE
+cb2907a61026   anniversary-network   bridge    local
+718cbdf88cad   arena                 bridge    local
+bb771b37a48b   bridge                bridge    local
+9795fc0b89fc   host                  host      local
+a130778b1244   none                  null      local
+1878fb9f4e3d   website_default       bridge    local
+f1aab3f73d5f   websiteour_default    bridge    local
